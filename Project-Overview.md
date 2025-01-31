@@ -69,8 +69,7 @@ I will work on this project alone.
 
 ## Schedule Page
 
-TODO
-
+The project's schedule is available [here](https://github.com/users/edautomation/projects/5/views/1).
 
 
 
