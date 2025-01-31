@@ -16,7 +16,9 @@ Two main use cases are covered in this project:
 
 In this project, a kernel module will be implemented to manage the communication with the peripheral board over a serial interface. A simple web interface will be created to visualize data read from the peripheral board. A second user-space application will be developed to accept commands from a serial terminal and forward them to the peripheral board. 
 
-![Architecture](https://github.com/user-attachments/assets/d404fcb4-3c8d-47e9-b960-eba9a220683a)
+![Architecture](https://github.com/user-attachments/assets/3b092280-7634-4ae3-9d3f-a70f53a2765b)
+
+_Note : Component with hatches are "optional" component which I will implement if time permits._
 
 _Note : the `Register mapping` data store is a simple file mapping register addresses to data types and friendly names._
 
