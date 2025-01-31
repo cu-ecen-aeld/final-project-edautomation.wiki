@@ -72,5 +72,12 @@ I will work on this project alone.
 The project's schedule is available [here](https://github.com/users/edautomation/projects/5/views/1).
 
 
+## Future Work
+
+The following improvements can be made to the project:
+- Allow multiple registers to be read or written at a time.
+- Create a web interface for monitoring the peripheral board
+
+
 
 
