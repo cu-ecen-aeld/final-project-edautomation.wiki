@@ -10,11 +10,11 @@ I want to explore the possibility to communicate with this peripheral board usin
 
 Two main use cases are covered in this project:
 1. A user wants to monitor the state of the sensors and actuators connected to the peripheral board. A simple web interface allows to browse through the measurements and the actuator's states.
-2. An admin wants to control the actuators connected to the peripheral board. A simple serial interface allows to change the state of the actuators.
+2. An admin wants to control the actuators connected to the peripheral board. A simple console application allows to change the state of the actuators.
 
 ## Architecture Overview and Data-Flow
 
-In this project, a kernel module will be implemented to manage the communication with the peripheral board over a serial interface. A simple web interface will be created to visualize data read from the peripheral board. A second user-space application will be developed to accept commands from a serial terminal and forward them to the peripheral board. 
+In this project, a kernel module will be implemented to manage the communication with the peripheral board over a serial interface. A simple web interface will be created to visualize data read from the peripheral board. A second user-space application will be developed to accept commands from the standard input and forward them to the peripheral board. 
 
 ![Architecture](https://github.com/user-attachments/assets/3b092280-7634-4ae3-9d3f-a70f53a2765b)
 
