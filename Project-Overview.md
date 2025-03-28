@@ -36,6 +36,7 @@ The hardware will be sourced by myself. I will use a BeagleBoneBlack as a develo
 I plan to use the following open-source projects:
 - [Buildroot](https://buildroot.org/) to create the custom embedded-linux image.
 - [nanoMODBUS](https://github.com/debevv/nanoMODBUS), which is a very light-weight Modbus library. As it does not allocate memory by itself, we can use it in the Kernel without modification.
+- [ht](https://github.com/benhoyt/ht) to create a hash table for mapping of friendly names to modbus registers. 
 
 ## Previously Discussed Content
 
