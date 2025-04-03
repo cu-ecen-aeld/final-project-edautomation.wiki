@@ -6,7 +6,6 @@ This page provide's an overview of Emile's contribution to the AESD Final Projec
 The video demonstrates:
 
 - Goal of the project
-- Downloading target image and writing it to the sd card
 - Booting the target
 - Showing the mapping file
 - Reading and writing modbus registers
